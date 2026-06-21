@@ -1,0 +1,21 @@
+# LaTeX Auxiliary Files (Ignore)
+*.aux
+*.log
+*.out
+*.toc
+*.bcf
+*.blg
+*.run.xml
+*.synctex.gz
+*~
+chapters/*.aux
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Heavy reference and course materials (Ignore)
+מאמרים/
+נספחים/
+הנחיות תבניות ודוגמאות/
+

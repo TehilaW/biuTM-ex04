@@ -1,0 +1,1397 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{add2018promotion}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=47243f58bc5725bdbd1cc0c06dccb4b9}{%
+           family={{ADD Research Group}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{47243f58bc5725bdbd1cc0c06dccb4b9}
+      \strng{fullhash}{47243f58bc5725bdbd1cc0c06dccb4b9}
+      \strng{fullhashraw}{47243f58bc5725bdbd1cc0c06dccb4b9}
+      \strng{bibnamehash}{47243f58bc5725bdbd1cc0c06dccb4b9}
+      \strng{authorbibnamehash}{47243f58bc5725bdbd1cc0c06dccb4b9}
+      \strng{authornamehash}{47243f58bc5725bdbd1cc0c06dccb4b9}
+      \strng{authorfullhash}{47243f58bc5725bdbd1cc0c06dccb4b9}
+      \strng{authorfullhashraw}{47243f58bc5725bdbd1cc0c06dccb4b9}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Business Research}
+      \field{title}{Regulatory focus and persuasion in anti-drunk driving campaigns}
+      \field{volume}{90}
+      \field{year}{2018}
+      \field{pages}{210\bibrangedash 220}
+      \range{pages}{11}
+    \endentry
+    \entry{roadside2006emotional}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=510d625faf91f16df304c5c4f27c5820}{%
+           family={{Attention \& Behaviour Researchers}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{510d625faf91f16df304c5c4f27c5820}
+      \strng{fullhash}{510d625faf91f16df304c5c4f27c5820}
+      \strng{fullhashraw}{510d625faf91f16df304c5c4f27c5820}
+      \strng{bibnamehash}{510d625faf91f16df304c5c4f27c5820}
+      \strng{authorbibnamehash}{510d625faf91f16df304c5c4f27c5820}
+      \strng{authornamehash}{510d625faf91f16df304c5c4f27c5820}
+      \strng{authorfullhash}{510d625faf91f16df304c5c4f27c5820}
+      \strng{authorfullhashraw}{510d625faf91f16df304c5c4f27c5820}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Accident Analysis \& Prevention}
+      \field{title}{How the emotional content of roadside images affect driver attention and performance}
+      \field{volume}{102}
+      \field{year}{2006}
+      \field{pages}{145\bibrangedash 155}
+      \range{pages}{11}
+    \endentry
+    \entry{cathcart2016judged}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=459d37507e3dfe4f868e2c302ca95337}{%
+           family={Cathcart},
+           familyi={C\bibinitperiod},
+           given={Rachel\bibnamedelima L},
+           giveni={R\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b5aa6b0f6d620feeac39c2f76b3b2d01}{%
+           family={Glendon},
+           familyi={G\bibinitperiod},
+           given={A\bibnamedelima Ian},
+           giveni={A\bibinitperiod\bibinitdelim I\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{a45fa8abb2f72df60e6093b98a503b96}
+      \strng{fullhash}{a45fa8abb2f72df60e6093b98a503b96}
+      \strng{fullhashraw}{a45fa8abb2f72df60e6093b98a503b96}
+      \strng{bibnamehash}{a45fa8abb2f72df60e6093b98a503b96}
+      \strng{authorbibnamehash}{a45fa8abb2f72df60e6093b98a503b96}
+      \strng{authornamehash}{a45fa8abb2f72df60e6093b98a503b96}
+      \strng{authorfullhash}{a45fa8abb2f72df60e6093b98a503b96}
+      \strng{authorfullhashraw}{a45fa8abb2f72df60e6093b98a503b96}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Accident Analysis \& Prevention}
+      \field{title}{Judged effectiveness of threat and coping appraisal anti-speeding messages}
+      \field{volume}{96}
+      \field{year}{2016}
+      \field{pages}{237\bibrangedash 248}
+      \range{pages}{12}
+    \endentry
+    \entry{cauberghe2009fear}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=13f185ac1f58281dc38f1c4395ceb1da}{%
+           family={Cauberghe},
+           familyi={C\bibinitperiod},
+           given={Verolien},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=60900e6ea02b0515cb12fe540cd47fa8}{%
+           family={De\bibnamedelima Pelsmacker},
+           familyi={D\bibinitperiod\bibinitdelim P\bibinitperiod},
+           given={Patrick},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cb785027a316116f83943e0214e021ec}{%
+           family={Janssens},
+           familyi={J\bibinitperiod},
+           given={Wim},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0d7e043571b30c0dde36e3ad89b15fb2}{%
+           family={Dens},
+           familyi={D\bibinitperiod},
+           given={Nathalie},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{2d059ff4e20ef408d1989c7ddd2b1e1d}
+      \strng{fullhash}{2c4864f09d7d32a6f4b67492f7f49ff2}
+      \strng{fullhashraw}{2c4864f09d7d32a6f4b67492f7f49ff2}
+      \strng{bibnamehash}{2c4864f09d7d32a6f4b67492f7f49ff2}
+      \strng{authorbibnamehash}{2c4864f09d7d32a6f4b67492f7f49ff2}
+      \strng{authornamehash}{2d059ff4e20ef408d1989c7ddd2b1e1d}
+      \strng{authorfullhash}{2c4864f09d7d32a6f4b67492f7f49ff2}
+      \strng{authorfullhashraw}{2c4864f09d7d32a6f4b67492f7f49ff2}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Accident Analysis \& Prevention}
+      \field{number}{2}
+      \field{title}{Fear, threat and efficacy in threat appeals: Message involvement as a key mediator to message acceptance}
+      \field{volume}{41}
+      \field{year}{2009}
+      \field{pages}{276\bibrangedash 285}
+      \range{pages}{10}
+    \endentry
+    \entry{comparative2024phone}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=85b59384f22c7160dff66db3ab84a2ca}{%
+           family={{Comparative Judgements Group}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{85b59384f22c7160dff66db3ab84a2ca}
+      \strng{fullhash}{85b59384f22c7160dff66db3ab84a2ca}
+      \strng{fullhashraw}{85b59384f22c7160dff66db3ab84a2ca}
+      \strng{bibnamehash}{85b59384f22c7160dff66db3ab84a2ca}
+      \strng{authorbibnamehash}{85b59384f22c7160dff66db3ab84a2ca}
+      \strng{authornamehash}{85b59384f22c7160dff66db3ab84a2ca}
+      \strng{authorfullhash}{85b59384f22c7160dff66db3ab84a2ca}
+      \strng{authorfullhashraw}{85b59384f22c7160dff66db3ab84a2ca}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Accident Analysis \& Prevention}
+      \field{title}{Do comparative judgements affect the perceived relevance of mobile phone road safety campaigns?}
+      \field{volume}{112}
+      \field{year}{2024}
+      \field{pages}{130\bibrangedash 142}
+      \range{pages}{13}
+    \endentry
+    \entry{czech2018cost}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=eb3f204ebb3d80065259c7b741c93060}{%
+           family={{CZRSO}},
+           familyi={C\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=0b6ad3f624e823378b34828b00d31e4d}{%
+           family={{CSODN}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{3e201ef87ec2ec689ba0850ddc91d318}
+      \strng{fullhash}{3e201ef87ec2ec689ba0850ddc91d318}
+      \strng{fullhashraw}{3e201ef87ec2ec689ba0850ddc91d318}
+      \strng{bibnamehash}{3e201ef87ec2ec689ba0850ddc91d318}
+      \strng{authorbibnamehash}{3e201ef87ec2ec689ba0850ddc91d318}
+      \strng{authornamehash}{3e201ef87ec2ec689ba0850ddc91d318}
+      \strng{authorfullhash}{3e201ef87ec2ec689ba0850ddc91d318}
+      \strng{authorfullhashraw}{3e201ef87ec2ec689ba0850ddc91d318}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Accident Analysis \& Prevention}
+      \field{title}{Cost benefit study of a safety campaign's impact on road safety}
+      \field{volume}{111}
+      \field{year}{2018}
+      \field{pages}{120\bibrangedash 130}
+      \range{pages}{11}
+    \endentry
+    \entry{drivefit2023rct}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=44460f2ff01c9c53fe5b2d3e91de393c}{%
+           family={{Devon UK Schools Group}},
+           familyi={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{44460f2ff01c9c53fe5b2d3e91de393c}
+      \strng{fullhash}{44460f2ff01c9c53fe5b2d3e91de393c}
+      \strng{fullhashraw}{44460f2ff01c9c53fe5b2d3e91de393c}
+      \strng{bibnamehash}{44460f2ff01c9c53fe5b2d3e91de393c}
+      \strng{authorbibnamehash}{44460f2ff01c9c53fe5b2d3e91de393c}
+      \strng{authornamehash}{44460f2ff01c9c53fe5b2d3e91de393c}
+      \strng{authorfullhash}{44460f2ff01c9c53fe5b2d3e91de393c}
+      \strng{authorfullhashraw}{44460f2ff01c9c53fe5b2d3e91de393c}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Transportation Research Part F: Psychology and Behaviour}
+      \field{title}{DriveFit: A pre-driver education intervention cluster randomised controlled trial using the Theory of Planned Behaviour}
+      \field{volume}{94}
+      \field{year}{2023}
+      \field{pages}{379\bibrangedash 397}
+      \range{pages}{19}
+    \endentry
+    \entry{distracted2019british}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=564caf32b1681f3e479890023e4ba43f}{%
+           family={{Distracted Driving British Group}},
+           familyi={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{564caf32b1681f3e479890023e4ba43f}
+      \strng{fullhash}{564caf32b1681f3e479890023e4ba43f}
+      \strng{fullhashraw}{564caf32b1681f3e479890023e4ba43f}
+      \strng{bibnamehash}{564caf32b1681f3e479890023e4ba43f}
+      \strng{authorbibnamehash}{564caf32b1681f3e479890023e4ba43f}
+      \strng{authornamehash}{564caf32b1681f3e479890023e4ba43f}
+      \strng{authorfullhash}{564caf32b1681f3e479890023e4ba43f}
+      \strng{authorfullhashraw}{564caf32b1681f3e479890023e4ba43f}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Social Marketing}
+      \field{title}{Distracted driving prevention: An analysis of fear appeals in British campaigns based on EPPM}
+      \field{volume}{7}
+      \field{year}{2019}
+      \field{pages}{105\bibrangedash 118}
+      \range{pages}{14}
+    \endentry
+    \entry{texting2018driving}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=3b8f78c362a8aee35eed76b6a9c5717e}{%
+           family={{Distracted Driving Texting Group}},
+           familyi={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{3b8f78c362a8aee35eed76b6a9c5717e}
+      \strng{fullhash}{3b8f78c362a8aee35eed76b6a9c5717e}
+      \strng{fullhashraw}{3b8f78c362a8aee35eed76b6a9c5717e}
+      \strng{bibnamehash}{3b8f78c362a8aee35eed76b6a9c5717e}
+      \strng{authorbibnamehash}{3b8f78c362a8aee35eed76b6a9c5717e}
+      \strng{authornamehash}{3b8f78c362a8aee35eed76b6a9c5717e}
+      \strng{authorfullhash}{3b8f78c362a8aee35eed76b6a9c5717e}
+      \strng{authorfullhashraw}{3b8f78c362a8aee35eed76b6a9c5717e}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Social Marketing}
+      \field{title}{Improving the effectiveness of anti-texting and driving PSAs: Emotional appeals, fear and perceived creativity}
+      \field{volume}{6}
+      \field{year}{2018}
+      \field{pages}{103\bibrangedash 115}
+      \range{pages}{13}
+    \endentry
+    \entry{affect2007humor}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c75c810451ae0104f5faa48aeefa7313}{%
+           family={{ELM Researchers}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{c75c810451ae0104f5faa48aeefa7313}
+      \strng{fullhash}{c75c810451ae0104f5faa48aeefa7313}
+      \strng{fullhashraw}{c75c810451ae0104f5faa48aeefa7313}
+      \strng{bibnamehash}{c75c810451ae0104f5faa48aeefa7313}
+      \strng{authorbibnamehash}{c75c810451ae0104f5faa48aeefa7313}
+      \strng{authornamehash}{c75c810451ae0104f5faa48aeefa7313}
+      \strng{authorfullhash}{c75c810451ae0104f5faa48aeefa7313}
+      \strng{authorfullhashraw}{c75c810451ae0104f5faa48aeefa7313}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Accident Analysis \& Prevention}
+      \field{title}{An examination of message-relevant affect in road safety messages: Fear versus humor}
+      \field{volume}{99}
+      \field{year}{2007}
+      \field{pages}{167\bibrangedash 177}
+      \range{pages}{11}
+    \endentry
+    \entry{guttman2015persuasive}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=586e7510f21508bf15e5fae565bf4c14}{%
+           family={Guttman},
+           familyi={G\bibinitperiod},
+           given={Nurit},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{586e7510f21508bf15e5fae565bf4c14}
+      \strng{fullhash}{586e7510f21508bf15e5fae565bf4c14}
+      \strng{fullhashraw}{586e7510f21508bf15e5fae565bf4c14}
+      \strng{bibnamehash}{586e7510f21508bf15e5fae565bf4c14}
+      \strng{authorbibnamehash}{586e7510f21508bf15e5fae565bf4c14}
+      \strng{authornamehash}{586e7510f21508bf15e5fae565bf4c14}
+      \strng{authorfullhash}{586e7510f21508bf15e5fae565bf4c14}
+      \strng{authorfullhashraw}{586e7510f21508bf15e5fae565bf4c14}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Accident Analysis \& Prevention}
+      \field{title}{Persuasive appeals in road safety communication campaigns: Theoretical frameworks and practical implications from the analysis of a decade of road safety campaign materials}
+      \field{volume}{84}
+      \field{year}{2015}
+      \field{pages}{153\bibrangedash 164}
+      \range{pages}{12}
+    \endentry
+    \entry{fear2023novice}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e0727ac847078b88e0164d6b7b8e6dbd}{%
+           family={{Hazard Perception Authors}},
+           familyi={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{e0727ac847078b88e0164d6b7b8e6dbd}
+      \strng{fullhash}{e0727ac847078b88e0164d6b7b8e6dbd}
+      \strng{fullhashraw}{e0727ac847078b88e0164d6b7b8e6dbd}
+      \strng{bibnamehash}{e0727ac847078b88e0164d6b7b8e6dbd}
+      \strng{authorbibnamehash}{e0727ac847078b88e0164d6b7b8e6dbd}
+      \strng{authornamehash}{e0727ac847078b88e0164d6b7b8e6dbd}
+      \strng{authorfullhash}{e0727ac847078b88e0164d6b7b8e6dbd}
+      \strng{authorfullhashraw}{e0727ac847078b88e0164d6b7b8e6dbd}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Accident Analysis \& Prevention}
+      \field{title}{The effect of fear appeals on novice drivers' hazard perception: An fNIRs study}
+      \field{volume}{109}
+      \field{year}{2023}
+      \field{pages}{150\bibrangedash 162}
+      \range{pages}{13}
+    \endentry
+    \entry{emotional2013mdsi}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ac827a1fc1fb2e98167274b6909cd0d5}{%
+           family={{MDSI Researchers}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{ac827a1fc1fb2e98167274b6909cd0d5}
+      \strng{fullhash}{ac827a1fc1fb2e98167274b6909cd0d5}
+      \strng{fullhashraw}{ac827a1fc1fb2e98167274b6909cd0d5}
+      \strng{bibnamehash}{ac827a1fc1fb2e98167274b6909cd0d5}
+      \strng{authorbibnamehash}{ac827a1fc1fb2e98167274b6909cd0d5}
+      \strng{authornamehash}{ac827a1fc1fb2e98167274b6909cd0d5}
+      \strng{authorfullhash}{ac827a1fc1fb2e98167274b6909cd0d5}
+      \strng{authorfullhashraw}{ac827a1fc1fb2e98167274b6909cd0d5}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Accident Analysis \& Prevention}
+      \field{title}{Emotional road-side advertisements and driving speed: The role of reckless and careless driving style}
+      \field{volume}{108}
+      \field{year}{2013}
+      \field{pages}{112\bibrangedash 122}
+      \range{pages}{11}
+    \endentry
+    \entry{guilt2019fate}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c0617540484da9428150b5895a908d6e}{%
+           family={{Negotiable Fate Group}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{c0617540484da9428150b5895a908d6e}
+      \strng{fullhash}{c0617540484da9428150b5895a908d6e}
+      \strng{fullhashraw}{c0617540484da9428150b5895a908d6e}
+      \strng{bibnamehash}{c0617540484da9428150b5895a908d6e}
+      \strng{authorbibnamehash}{c0617540484da9428150b5895a908d6e}
+      \strng{authornamehash}{c0617540484da9428150b5895a908d6e}
+      \strng{authorfullhash}{c0617540484da9428150b5895a908d6e}
+      \strng{authorfullhashraw}{c0617540484da9428150b5895a908d6e}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Australasian Marketing Journal}
+      \field{number}{4}
+      \field{title}{Belief in fate and self-efficacy in road safety advertising based on guilt: An explanation based on negotiable fate}
+      \field{volume}{27}
+      \field{year}{2019}
+      \field{pages}{220\bibrangedash 230}
+      \range{pages}{11}
+    \endentry
+    \entry{phillips2011meta}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=db01051f508fefb2b401cd89cfecc5a4}{%
+           family={Phillips},
+           familyi={P\bibinitperiod},
+           given={Ross\bibnamedelima Owen},
+           giveni={R\bibinitperiod\bibinitdelim O\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9a856e45e226d97f2275cbdd014ae068}{%
+           family={Ulleberg},
+           familyi={U\bibinitperiod},
+           given={P{å}l},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e234bc03f44eba14e5c052677ad6370f}{%
+           family={Vaa},
+           familyi={V\bibinitperiod},
+           given={Truls},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{7cd609e88210a67f6b097204edc8a86e}
+      \strng{fullhash}{9e7aff62d714c3c9ba1b3b097a2bbdfb}
+      \strng{fullhashraw}{9e7aff62d714c3c9ba1b3b097a2bbdfb}
+      \strng{bibnamehash}{9e7aff62d714c3c9ba1b3b097a2bbdfb}
+      \strng{authorbibnamehash}{9e7aff62d714c3c9ba1b3b097a2bbdfb}
+      \strng{authornamehash}{7cd609e88210a67f6b097204edc8a86e}
+      \strng{authorfullhash}{9e7aff62d714c3c9ba1b3b097a2bbdfb}
+      \strng{authorfullhashraw}{9e7aff62d714c3c9ba1b3b097a2bbdfb}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Accident Analysis \& Prevention}
+      \field{number}{3}
+      \field{title}{Meta-analysis of the effect of road safety campaigns on accidents}
+      \field{volume}{43}
+      \field{year}{2011}
+      \field{pages}{1204\bibrangedash 1218}
+      \range{pages}{15}
+    \endentry
+    \entry{ticket2023speeding}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ccb2273f7fd8c3f8e82cafdb4fa0317f}{%
+           family={{PMT Ticket Group}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{ccb2273f7fd8c3f8e82cafdb4fa0317f}
+      \strng{fullhash}{ccb2273f7fd8c3f8e82cafdb4fa0317f}
+      \strng{fullhashraw}{ccb2273f7fd8c3f8e82cafdb4fa0317f}
+      \strng{bibnamehash}{ccb2273f7fd8c3f8e82cafdb4fa0317f}
+      \strng{authorbibnamehash}{ccb2273f7fd8c3f8e82cafdb4fa0317f}
+      \strng{authornamehash}{ccb2273f7fd8c3f8e82cafdb4fa0317f}
+      \strng{authorfullhash}{ccb2273f7fd8c3f8e82cafdb4fa0317f}
+      \strng{authorfullhashraw}{ccb2273f7fd8c3f8e82cafdb4fa0317f}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Transportation Research Interdisciplinary Perspectives}
+      \field{title}{The effects of rational and emotional anti-speeding messages attached to administrative speeding tickets}
+      \field{volume}{17}
+      \field{year}{2023}
+      \field{pages}{100726}
+      \range{pages}{1}
+    \endentry
+    \entry{saguenay2023speed}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4c3ded5afcc91eedc085d2143826492f}{%
+           family={{Saguenay Police Group}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{4c3ded5afcc91eedc085d2143826492f}
+      \strng{fullhash}{4c3ded5afcc91eedc085d2143826492f}
+      \strng{fullhashraw}{4c3ded5afcc91eedc085d2143826492f}
+      \strng{bibnamehash}{4c3ded5afcc91eedc085d2143826492f}
+      \strng{authorbibnamehash}{4c3ded5afcc91eedc085d2143826492f}
+      \strng{authornamehash}{4c3ded5afcc91eedc085d2143826492f}
+      \strng{authorfullhash}{4c3ded5afcc91eedc085d2143826492f}
+      \strng{authorfullhashraw}{4c3ded5afcc91eedc085d2143826492f}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Environmental Research and Public Health}
+      \field{title}{Speed reduction effects of roadside damaged car displays and billboards: A field evaluation in Saguenay}
+      \field{volume}{20}
+      \field{year}{2023}
+      \field{pages}{6012}
+      \range{pages}{1}
+    \endentry
+    \entry{prosocial2023driving}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=fb51c21301054b899cf4552ed6f0ae5b}{%
+           family={{SatMDT Researchers}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{fb51c21301054b899cf4552ed6f0ae5b}
+      \strng{fullhash}{fb51c21301054b899cf4552ed6f0ae5b}
+      \strng{fullhashraw}{fb51c21301054b899cf4552ed6f0ae5b}
+      \strng{bibnamehash}{fb51c21301054b899cf4552ed6f0ae5b}
+      \strng{authorbibnamehash}{fb51c21301054b899cf4552ed6f0ae5b}
+      \strng{authornamehash}{fb51c21301054b899cf4552ed6f0ae5b}
+      \strng{authorfullhash}{fb51c21301054b899cf4552ed6f0ae5b}
+      \strng{authorfullhashraw}{fb51c21301054b899cf4552ed6f0ae5b}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Transportation Research Part F: Psychology and Behaviour}
+      \field{title}{Examining the effects of road safety advertising that encourages prosocial driving behaviour}
+      \field{volume}{95}
+      \field{year}{2023}
+      \field{pages}{200\bibrangedash 212}
+      \range{pages}{13}
+    \endentry
+    \entry{physical2005threats}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4d515b2968dfe867db497c4c83d4ec37}{%
+           family={{Social Marketing Researchers}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{4d515b2968dfe867db497c4c83d4ec37}
+      \strng{fullhash}{4d515b2968dfe867db497c4c83d4ec37}
+      \strng{fullhashraw}{4d515b2968dfe867db497c4c83d4ec37}
+      \strng{bibnamehash}{4d515b2968dfe867db497c4c83d4ec37}
+      \strng{authorbibnamehash}{4d515b2968dfe867db497c4c83d4ec37}
+      \strng{authornamehash}{4d515b2968dfe867db497c4c83d4ec37}
+      \strng{authorfullhash}{4d515b2968dfe867db497c4c83d4ec37}
+      \strng{authorfullhashraw}{4d515b2968dfe867db497c4c83d4ec37}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Accident Analysis \& Prevention}
+      \field{title}{Examining the effectiveness of physical threats in road safety advertising: Third-person effect and gender}
+      \field{volume}{98}
+      \field{year}{2005}
+      \field{pages}{85\bibrangedash 95}
+      \range{pages}{11}
+    \endentry
+    \entry{spain2023evolution}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=89fe46a549a97a8e6932137cab21ecdf}{%
+           family={{Spain Traffic Safety Group}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{89fe46a549a97a8e6932137cab21ecdf}
+      \strng{fullhash}{89fe46a549a97a8e6932137cab21ecdf}
+      \strng{fullhashraw}{89fe46a549a97a8e6932137cab21ecdf}
+      \strng{bibnamehash}{89fe46a549a97a8e6932137cab21ecdf}
+      \strng{authorbibnamehash}{89fe46a549a97a8e6932137cab21ecdf}
+      \strng{authornamehash}{89fe46a549a97a8e6932137cab21ecdf}
+      \strng{authorfullhash}{89fe46a549a97a8e6932137cab21ecdf}
+      \strng{authorfullhashraw}{89fe46a549a97a8e6932137cab21ecdf}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Accident Analysis \& Prevention}
+      \field{title}{Evolution and effectiveness of road safety advertisements in Spain over 62 years (1960-2021)}
+      \field{volume}{110}
+      \field{year}{2023}
+      \field{pages}{245\bibrangedash 258}
+      \range{pages}{14}
+    \endentry
+    \entry{swedish2013effectiveness}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=03cbfe57161d12f0b48264fc13ef93b7}{%
+           family={{Swedish Road Administration}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{03cbfe57161d12f0b48264fc13ef93b7}
+      \strng{fullhash}{03cbfe57161d12f0b48264fc13ef93b7}
+      \strng{fullhashraw}{03cbfe57161d12f0b48264fc13ef93b7}
+      \strng{bibnamehash}{03cbfe57161d12f0b48264fc13ef93b7}
+      \strng{authorbibnamehash}{03cbfe57161d12f0b48264fc13ef93b7}
+      \strng{authornamehash}{03cbfe57161d12f0b48264fc13ef93b7}
+      \strng{authorfullhash}{03cbfe57161d12f0b48264fc13ef93b7}
+      \strng{authorfullhashraw}{03cbfe57161d12f0b48264fc13ef93b7}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Accident Analysis \& Prevention}
+      \field{title}{The effectiveness of road safety interventions using three different messages: Emotional, factual or combined}
+      \field{volume}{105}
+      \field{year}{2013}
+      \field{pages}{78\bibrangedash 88}
+      \range{pages}{11}
+    \endentry
+    \entry{yavrus2002workshops}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=fc9415d547f224e61fa0379fddb990f8}{%
+           family={{YA-VRUs Workshops}},
+           familyi={Y\bibinitperiod}}}%
+      }
+      \strng{namehash}{fc9415d547f224e61fa0379fddb990f8}
+      \strng{fullhash}{fc9415d547f224e61fa0379fddb990f8}
+      \strng{fullhashraw}{fc9415d547f224e61fa0379fddb990f8}
+      \strng{bibnamehash}{fc9415d547f224e61fa0379fddb990f8}
+      \strng{authorbibnamehash}{fc9415d547f224e61fa0379fddb990f8}
+      \strng{authornamehash}{fc9415d547f224e61fa0379fddb990f8}
+      \strng{authorfullhash}{fc9415d547f224e61fa0379fddb990f8}
+      \strng{authorfullhashraw}{fc9415d547f224e61fa0379fddb990f8}
+      \field{sortinit}{Y}
+      \field{sortinithash}{fd67ad5a9ef0f7456bdd9aab10fe1495}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Accident Analysis \& Prevention}
+      \field{title}{Realistic and instructive road safety messaging: YA-VRUs workshops and needs analysis}
+      \field{volume}{88}
+      \field{year}{2002}
+      \field{pages}{90\bibrangedash 102}
+      \range{pages}{13}
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{add2018promotion}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=47243f58bc5725bdbd1cc0c06dccb4b9}{%
+           family={{ADD Research Group}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{47243f58bc5725bdbd1cc0c06dccb4b9}
+      \strng{fullhash}{47243f58bc5725bdbd1cc0c06dccb4b9}
+      \strng{fullhashraw}{47243f58bc5725bdbd1cc0c06dccb4b9}
+      \strng{bibnamehash}{47243f58bc5725bdbd1cc0c06dccb4b9}
+      \strng{authorbibnamehash}{47243f58bc5725bdbd1cc0c06dccb4b9}
+      \strng{authornamehash}{47243f58bc5725bdbd1cc0c06dccb4b9}
+      \strng{authorfullhash}{47243f58bc5725bdbd1cc0c06dccb4b9}
+      \strng{authorfullhashraw}{47243f58bc5725bdbd1cc0c06dccb4b9}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Business Research}
+      \field{title}{Regulatory focus and persuasion in anti-drunk driving campaigns}
+      \field{volume}{90}
+      \field{year}{2018}
+      \field{pages}{210\bibrangedash 220}
+      \range{pages}{11}
+    \endentry
+    \entry{roadside2006emotional}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=510d625faf91f16df304c5c4f27c5820}{%
+           family={{Attention \& Behaviour Researchers}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{510d625faf91f16df304c5c4f27c5820}
+      \strng{fullhash}{510d625faf91f16df304c5c4f27c5820}
+      \strng{fullhashraw}{510d625faf91f16df304c5c4f27c5820}
+      \strng{bibnamehash}{510d625faf91f16df304c5c4f27c5820}
+      \strng{authorbibnamehash}{510d625faf91f16df304c5c4f27c5820}
+      \strng{authornamehash}{510d625faf91f16df304c5c4f27c5820}
+      \strng{authorfullhash}{510d625faf91f16df304c5c4f27c5820}
+      \strng{authorfullhashraw}{510d625faf91f16df304c5c4f27c5820}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Accident Analysis \& Prevention}
+      \field{title}{How the emotional content of roadside images affect driver attention and performance}
+      \field{volume}{102}
+      \field{year}{2006}
+      \field{pages}{145\bibrangedash 155}
+      \range{pages}{11}
+    \endentry
+    \entry{cathcart2016judged}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=459d37507e3dfe4f868e2c302ca95337}{%
+           family={Cathcart},
+           familyi={C\bibinitperiod},
+           given={Rachel\bibnamedelima L},
+           giveni={R\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b5aa6b0f6d620feeac39c2f76b3b2d01}{%
+           family={Glendon},
+           familyi={G\bibinitperiod},
+           given={A\bibnamedelima Ian},
+           giveni={A\bibinitperiod\bibinitdelim I\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{a45fa8abb2f72df60e6093b98a503b96}
+      \strng{fullhash}{a45fa8abb2f72df60e6093b98a503b96}
+      \strng{fullhashraw}{a45fa8abb2f72df60e6093b98a503b96}
+      \strng{bibnamehash}{a45fa8abb2f72df60e6093b98a503b96}
+      \strng{authorbibnamehash}{a45fa8abb2f72df60e6093b98a503b96}
+      \strng{authornamehash}{a45fa8abb2f72df60e6093b98a503b96}
+      \strng{authorfullhash}{a45fa8abb2f72df60e6093b98a503b96}
+      \strng{authorfullhashraw}{a45fa8abb2f72df60e6093b98a503b96}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Accident Analysis \& Prevention}
+      \field{title}{Judged effectiveness of threat and coping appraisal anti-speeding messages}
+      \field{volume}{96}
+      \field{year}{2016}
+      \field{pages}{237\bibrangedash 248}
+      \range{pages}{12}
+    \endentry
+    \entry{cauberghe2009fear}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=13f185ac1f58281dc38f1c4395ceb1da}{%
+           family={Cauberghe},
+           familyi={C\bibinitperiod},
+           given={Verolien},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=60900e6ea02b0515cb12fe540cd47fa8}{%
+           family={De\bibnamedelima Pelsmacker},
+           familyi={D\bibinitperiod\bibinitdelim P\bibinitperiod},
+           given={Patrick},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cb785027a316116f83943e0214e021ec}{%
+           family={Janssens},
+           familyi={J\bibinitperiod},
+           given={Wim},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0d7e043571b30c0dde36e3ad89b15fb2}{%
+           family={Dens},
+           familyi={D\bibinitperiod},
+           given={Nathalie},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{2d059ff4e20ef408d1989c7ddd2b1e1d}
+      \strng{fullhash}{2c4864f09d7d32a6f4b67492f7f49ff2}
+      \strng{fullhashraw}{2c4864f09d7d32a6f4b67492f7f49ff2}
+      \strng{bibnamehash}{2c4864f09d7d32a6f4b67492f7f49ff2}
+      \strng{authorbibnamehash}{2c4864f09d7d32a6f4b67492f7f49ff2}
+      \strng{authornamehash}{2d059ff4e20ef408d1989c7ddd2b1e1d}
+      \strng{authorfullhash}{2c4864f09d7d32a6f4b67492f7f49ff2}
+      \strng{authorfullhashraw}{2c4864f09d7d32a6f4b67492f7f49ff2}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Accident Analysis \& Prevention}
+      \field{number}{2}
+      \field{title}{Fear, threat and efficacy in threat appeals: Message involvement as a key mediator to message acceptance}
+      \field{volume}{41}
+      \field{year}{2009}
+      \field{pages}{276\bibrangedash 285}
+      \range{pages}{10}
+    \endentry
+    \entry{comparative2024phone}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=85b59384f22c7160dff66db3ab84a2ca}{%
+           family={{Comparative Judgements Group}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{85b59384f22c7160dff66db3ab84a2ca}
+      \strng{fullhash}{85b59384f22c7160dff66db3ab84a2ca}
+      \strng{fullhashraw}{85b59384f22c7160dff66db3ab84a2ca}
+      \strng{bibnamehash}{85b59384f22c7160dff66db3ab84a2ca}
+      \strng{authorbibnamehash}{85b59384f22c7160dff66db3ab84a2ca}
+      \strng{authornamehash}{85b59384f22c7160dff66db3ab84a2ca}
+      \strng{authorfullhash}{85b59384f22c7160dff66db3ab84a2ca}
+      \strng{authorfullhashraw}{85b59384f22c7160dff66db3ab84a2ca}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Accident Analysis \& Prevention}
+      \field{title}{Do comparative judgements affect the perceived relevance of mobile phone road safety campaigns?}
+      \field{volume}{112}
+      \field{year}{2024}
+      \field{pages}{130\bibrangedash 142}
+      \range{pages}{13}
+    \endentry
+    \entry{czech2018cost}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=eb3f204ebb3d80065259c7b741c93060}{%
+           family={{CZRSO}},
+           familyi={C\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=0b6ad3f624e823378b34828b00d31e4d}{%
+           family={{CSODN}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{3e201ef87ec2ec689ba0850ddc91d318}
+      \strng{fullhash}{3e201ef87ec2ec689ba0850ddc91d318}
+      \strng{fullhashraw}{3e201ef87ec2ec689ba0850ddc91d318}
+      \strng{bibnamehash}{3e201ef87ec2ec689ba0850ddc91d318}
+      \strng{authorbibnamehash}{3e201ef87ec2ec689ba0850ddc91d318}
+      \strng{authornamehash}{3e201ef87ec2ec689ba0850ddc91d318}
+      \strng{authorfullhash}{3e201ef87ec2ec689ba0850ddc91d318}
+      \strng{authorfullhashraw}{3e201ef87ec2ec689ba0850ddc91d318}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Accident Analysis \& Prevention}
+      \field{title}{Cost benefit study of a safety campaign's impact on road safety}
+      \field{volume}{111}
+      \field{year}{2018}
+      \field{pages}{120\bibrangedash 130}
+      \range{pages}{11}
+    \endentry
+    \entry{drivefit2023rct}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=44460f2ff01c9c53fe5b2d3e91de393c}{%
+           family={{Devon UK Schools Group}},
+           familyi={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{44460f2ff01c9c53fe5b2d3e91de393c}
+      \strng{fullhash}{44460f2ff01c9c53fe5b2d3e91de393c}
+      \strng{fullhashraw}{44460f2ff01c9c53fe5b2d3e91de393c}
+      \strng{bibnamehash}{44460f2ff01c9c53fe5b2d3e91de393c}
+      \strng{authorbibnamehash}{44460f2ff01c9c53fe5b2d3e91de393c}
+      \strng{authornamehash}{44460f2ff01c9c53fe5b2d3e91de393c}
+      \strng{authorfullhash}{44460f2ff01c9c53fe5b2d3e91de393c}
+      \strng{authorfullhashraw}{44460f2ff01c9c53fe5b2d3e91de393c}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Transportation Research Part F: Psychology and Behaviour}
+      \field{title}{DriveFit: A pre-driver education intervention cluster randomised controlled trial using the Theory of Planned Behaviour}
+      \field{volume}{94}
+      \field{year}{2023}
+      \field{pages}{379\bibrangedash 397}
+      \range{pages}{19}
+    \endentry
+    \entry{distracted2019british}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=564caf32b1681f3e479890023e4ba43f}{%
+           family={{Distracted Driving British Group}},
+           familyi={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{564caf32b1681f3e479890023e4ba43f}
+      \strng{fullhash}{564caf32b1681f3e479890023e4ba43f}
+      \strng{fullhashraw}{564caf32b1681f3e479890023e4ba43f}
+      \strng{bibnamehash}{564caf32b1681f3e479890023e4ba43f}
+      \strng{authorbibnamehash}{564caf32b1681f3e479890023e4ba43f}
+      \strng{authornamehash}{564caf32b1681f3e479890023e4ba43f}
+      \strng{authorfullhash}{564caf32b1681f3e479890023e4ba43f}
+      \strng{authorfullhashraw}{564caf32b1681f3e479890023e4ba43f}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Social Marketing}
+      \field{title}{Distracted driving prevention: An analysis of fear appeals in British campaigns based on EPPM}
+      \field{volume}{7}
+      \field{year}{2019}
+      \field{pages}{105\bibrangedash 118}
+      \range{pages}{14}
+    \endentry
+    \entry{texting2018driving}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=3b8f78c362a8aee35eed76b6a9c5717e}{%
+           family={{Distracted Driving Texting Group}},
+           familyi={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{3b8f78c362a8aee35eed76b6a9c5717e}
+      \strng{fullhash}{3b8f78c362a8aee35eed76b6a9c5717e}
+      \strng{fullhashraw}{3b8f78c362a8aee35eed76b6a9c5717e}
+      \strng{bibnamehash}{3b8f78c362a8aee35eed76b6a9c5717e}
+      \strng{authorbibnamehash}{3b8f78c362a8aee35eed76b6a9c5717e}
+      \strng{authornamehash}{3b8f78c362a8aee35eed76b6a9c5717e}
+      \strng{authorfullhash}{3b8f78c362a8aee35eed76b6a9c5717e}
+      \strng{authorfullhashraw}{3b8f78c362a8aee35eed76b6a9c5717e}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Social Marketing}
+      \field{title}{Improving the effectiveness of anti-texting and driving PSAs: Emotional appeals, fear and perceived creativity}
+      \field{volume}{6}
+      \field{year}{2018}
+      \field{pages}{103\bibrangedash 115}
+      \range{pages}{13}
+    \endentry
+    \entry{affect2007humor}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c75c810451ae0104f5faa48aeefa7313}{%
+           family={{ELM Researchers}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \strng{namehash}{c75c810451ae0104f5faa48aeefa7313}
+      \strng{fullhash}{c75c810451ae0104f5faa48aeefa7313}
+      \strng{fullhashraw}{c75c810451ae0104f5faa48aeefa7313}
+      \strng{bibnamehash}{c75c810451ae0104f5faa48aeefa7313}
+      \strng{authorbibnamehash}{c75c810451ae0104f5faa48aeefa7313}
+      \strng{authornamehash}{c75c810451ae0104f5faa48aeefa7313}
+      \strng{authorfullhash}{c75c810451ae0104f5faa48aeefa7313}
+      \strng{authorfullhashraw}{c75c810451ae0104f5faa48aeefa7313}
+      \field{sortinit}{E}
+      \field{sortinithash}{8da8a182d344d5b9047633dfc0cc9131}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Accident Analysis \& Prevention}
+      \field{title}{An examination of message-relevant affect in road safety messages: Fear versus humor}
+      \field{volume}{99}
+      \field{year}{2007}
+      \field{pages}{167\bibrangedash 177}
+      \range{pages}{11}
+    \endentry
+    \entry{guttman2015persuasive}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=586e7510f21508bf15e5fae565bf4c14}{%
+           family={Guttman},
+           familyi={G\bibinitperiod},
+           given={Nurit},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{586e7510f21508bf15e5fae565bf4c14}
+      \strng{fullhash}{586e7510f21508bf15e5fae565bf4c14}
+      \strng{fullhashraw}{586e7510f21508bf15e5fae565bf4c14}
+      \strng{bibnamehash}{586e7510f21508bf15e5fae565bf4c14}
+      \strng{authorbibnamehash}{586e7510f21508bf15e5fae565bf4c14}
+      \strng{authornamehash}{586e7510f21508bf15e5fae565bf4c14}
+      \strng{authorfullhash}{586e7510f21508bf15e5fae565bf4c14}
+      \strng{authorfullhashraw}{586e7510f21508bf15e5fae565bf4c14}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Accident Analysis \& Prevention}
+      \field{title}{Persuasive appeals in road safety communication campaigns: Theoretical frameworks and practical implications from the analysis of a decade of road safety campaign materials}
+      \field{volume}{84}
+      \field{year}{2015}
+      \field{pages}{153\bibrangedash 164}
+      \range{pages}{12}
+    \endentry
+    \entry{fear2023novice}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=e0727ac847078b88e0164d6b7b8e6dbd}{%
+           family={{Hazard Perception Authors}},
+           familyi={H\bibinitperiod}}}%
+      }
+      \strng{namehash}{e0727ac847078b88e0164d6b7b8e6dbd}
+      \strng{fullhash}{e0727ac847078b88e0164d6b7b8e6dbd}
+      \strng{fullhashraw}{e0727ac847078b88e0164d6b7b8e6dbd}
+      \strng{bibnamehash}{e0727ac847078b88e0164d6b7b8e6dbd}
+      \strng{authorbibnamehash}{e0727ac847078b88e0164d6b7b8e6dbd}
+      \strng{authornamehash}{e0727ac847078b88e0164d6b7b8e6dbd}
+      \strng{authorfullhash}{e0727ac847078b88e0164d6b7b8e6dbd}
+      \strng{authorfullhashraw}{e0727ac847078b88e0164d6b7b8e6dbd}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Accident Analysis \& Prevention}
+      \field{title}{The effect of fear appeals on novice drivers' hazard perception: An fNIRs study}
+      \field{volume}{109}
+      \field{year}{2023}
+      \field{pages}{150\bibrangedash 162}
+      \range{pages}{13}
+    \endentry
+    \entry{emotional2013mdsi}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ac827a1fc1fb2e98167274b6909cd0d5}{%
+           family={{MDSI Researchers}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{ac827a1fc1fb2e98167274b6909cd0d5}
+      \strng{fullhash}{ac827a1fc1fb2e98167274b6909cd0d5}
+      \strng{fullhashraw}{ac827a1fc1fb2e98167274b6909cd0d5}
+      \strng{bibnamehash}{ac827a1fc1fb2e98167274b6909cd0d5}
+      \strng{authorbibnamehash}{ac827a1fc1fb2e98167274b6909cd0d5}
+      \strng{authornamehash}{ac827a1fc1fb2e98167274b6909cd0d5}
+      \strng{authorfullhash}{ac827a1fc1fb2e98167274b6909cd0d5}
+      \strng{authorfullhashraw}{ac827a1fc1fb2e98167274b6909cd0d5}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Accident Analysis \& Prevention}
+      \field{title}{Emotional road-side advertisements and driving speed: The role of reckless and careless driving style}
+      \field{volume}{108}
+      \field{year}{2013}
+      \field{pages}{112\bibrangedash 122}
+      \range{pages}{11}
+    \endentry
+    \entry{guilt2019fate}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c0617540484da9428150b5895a908d6e}{%
+           family={{Negotiable Fate Group}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \strng{namehash}{c0617540484da9428150b5895a908d6e}
+      \strng{fullhash}{c0617540484da9428150b5895a908d6e}
+      \strng{fullhashraw}{c0617540484da9428150b5895a908d6e}
+      \strng{bibnamehash}{c0617540484da9428150b5895a908d6e}
+      \strng{authorbibnamehash}{c0617540484da9428150b5895a908d6e}
+      \strng{authornamehash}{c0617540484da9428150b5895a908d6e}
+      \strng{authorfullhash}{c0617540484da9428150b5895a908d6e}
+      \strng{authorfullhashraw}{c0617540484da9428150b5895a908d6e}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Australasian Marketing Journal}
+      \field{number}{4}
+      \field{title}{Belief in fate and self-efficacy in road safety advertising based on guilt: An explanation based on negotiable fate}
+      \field{volume}{27}
+      \field{year}{2019}
+      \field{pages}{220\bibrangedash 230}
+      \range{pages}{11}
+    \endentry
+    \entry{phillips2011meta}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=db01051f508fefb2b401cd89cfecc5a4}{%
+           family={Phillips},
+           familyi={P\bibinitperiod},
+           given={Ross\bibnamedelima Owen},
+           giveni={R\bibinitperiod\bibinitdelim O\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9a856e45e226d97f2275cbdd014ae068}{%
+           family={Ulleberg},
+           familyi={U\bibinitperiod},
+           given={P{å}l},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e234bc03f44eba14e5c052677ad6370f}{%
+           family={Vaa},
+           familyi={V\bibinitperiod},
+           given={Truls},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{7cd609e88210a67f6b097204edc8a86e}
+      \strng{fullhash}{9e7aff62d714c3c9ba1b3b097a2bbdfb}
+      \strng{fullhashraw}{9e7aff62d714c3c9ba1b3b097a2bbdfb}
+      \strng{bibnamehash}{9e7aff62d714c3c9ba1b3b097a2bbdfb}
+      \strng{authorbibnamehash}{9e7aff62d714c3c9ba1b3b097a2bbdfb}
+      \strng{authornamehash}{7cd609e88210a67f6b097204edc8a86e}
+      \strng{authorfullhash}{9e7aff62d714c3c9ba1b3b097a2bbdfb}
+      \strng{authorfullhashraw}{9e7aff62d714c3c9ba1b3b097a2bbdfb}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Accident Analysis \& Prevention}
+      \field{number}{3}
+      \field{title}{Meta-analysis of the effect of road safety campaigns on accidents}
+      \field{volume}{43}
+      \field{year}{2011}
+      \field{pages}{1204\bibrangedash 1218}
+      \range{pages}{15}
+    \endentry
+    \entry{ticket2023speeding}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ccb2273f7fd8c3f8e82cafdb4fa0317f}{%
+           family={{PMT Ticket Group}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{ccb2273f7fd8c3f8e82cafdb4fa0317f}
+      \strng{fullhash}{ccb2273f7fd8c3f8e82cafdb4fa0317f}
+      \strng{fullhashraw}{ccb2273f7fd8c3f8e82cafdb4fa0317f}
+      \strng{bibnamehash}{ccb2273f7fd8c3f8e82cafdb4fa0317f}
+      \strng{authorbibnamehash}{ccb2273f7fd8c3f8e82cafdb4fa0317f}
+      \strng{authornamehash}{ccb2273f7fd8c3f8e82cafdb4fa0317f}
+      \strng{authorfullhash}{ccb2273f7fd8c3f8e82cafdb4fa0317f}
+      \strng{authorfullhashraw}{ccb2273f7fd8c3f8e82cafdb4fa0317f}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Transportation Research Interdisciplinary Perspectives}
+      \field{title}{The effects of rational and emotional anti-speeding messages attached to administrative speeding tickets}
+      \field{volume}{17}
+      \field{year}{2023}
+      \field{pages}{100726}
+      \range{pages}{1}
+    \endentry
+    \entry{saguenay2023speed}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4c3ded5afcc91eedc085d2143826492f}{%
+           family={{Saguenay Police Group}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{4c3ded5afcc91eedc085d2143826492f}
+      \strng{fullhash}{4c3ded5afcc91eedc085d2143826492f}
+      \strng{fullhashraw}{4c3ded5afcc91eedc085d2143826492f}
+      \strng{bibnamehash}{4c3ded5afcc91eedc085d2143826492f}
+      \strng{authorbibnamehash}{4c3ded5afcc91eedc085d2143826492f}
+      \strng{authornamehash}{4c3ded5afcc91eedc085d2143826492f}
+      \strng{authorfullhash}{4c3ded5afcc91eedc085d2143826492f}
+      \strng{authorfullhashraw}{4c3ded5afcc91eedc085d2143826492f}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{International Journal of Environmental Research and Public Health}
+      \field{title}{Speed reduction effects of roadside damaged car displays and billboards: A field evaluation in Saguenay}
+      \field{volume}{20}
+      \field{year}{2023}
+      \field{pages}{6012}
+      \range{pages}{1}
+    \endentry
+    \entry{prosocial2023driving}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=fb51c21301054b899cf4552ed6f0ae5b}{%
+           family={{SatMDT Researchers}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{fb51c21301054b899cf4552ed6f0ae5b}
+      \strng{fullhash}{fb51c21301054b899cf4552ed6f0ae5b}
+      \strng{fullhashraw}{fb51c21301054b899cf4552ed6f0ae5b}
+      \strng{bibnamehash}{fb51c21301054b899cf4552ed6f0ae5b}
+      \strng{authorbibnamehash}{fb51c21301054b899cf4552ed6f0ae5b}
+      \strng{authornamehash}{fb51c21301054b899cf4552ed6f0ae5b}
+      \strng{authorfullhash}{fb51c21301054b899cf4552ed6f0ae5b}
+      \strng{authorfullhashraw}{fb51c21301054b899cf4552ed6f0ae5b}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Transportation Research Part F: Psychology and Behaviour}
+      \field{title}{Examining the effects of road safety advertising that encourages prosocial driving behaviour}
+      \field{volume}{95}
+      \field{year}{2023}
+      \field{pages}{200\bibrangedash 212}
+      \range{pages}{13}
+    \endentry
+    \entry{physical2005threats}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=4d515b2968dfe867db497c4c83d4ec37}{%
+           family={{Social Marketing Researchers}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{4d515b2968dfe867db497c4c83d4ec37}
+      \strng{fullhash}{4d515b2968dfe867db497c4c83d4ec37}
+      \strng{fullhashraw}{4d515b2968dfe867db497c4c83d4ec37}
+      \strng{bibnamehash}{4d515b2968dfe867db497c4c83d4ec37}
+      \strng{authorbibnamehash}{4d515b2968dfe867db497c4c83d4ec37}
+      \strng{authornamehash}{4d515b2968dfe867db497c4c83d4ec37}
+      \strng{authorfullhash}{4d515b2968dfe867db497c4c83d4ec37}
+      \strng{authorfullhashraw}{4d515b2968dfe867db497c4c83d4ec37}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Accident Analysis \& Prevention}
+      \field{title}{Examining the effectiveness of physical threats in road safety advertising: Third-person effect and gender}
+      \field{volume}{98}
+      \field{year}{2005}
+      \field{pages}{85\bibrangedash 95}
+      \range{pages}{11}
+    \endentry
+    \entry{spain2023evolution}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=89fe46a549a97a8e6932137cab21ecdf}{%
+           family={{Spain Traffic Safety Group}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{89fe46a549a97a8e6932137cab21ecdf}
+      \strng{fullhash}{89fe46a549a97a8e6932137cab21ecdf}
+      \strng{fullhashraw}{89fe46a549a97a8e6932137cab21ecdf}
+      \strng{bibnamehash}{89fe46a549a97a8e6932137cab21ecdf}
+      \strng{authorbibnamehash}{89fe46a549a97a8e6932137cab21ecdf}
+      \strng{authornamehash}{89fe46a549a97a8e6932137cab21ecdf}
+      \strng{authorfullhash}{89fe46a549a97a8e6932137cab21ecdf}
+      \strng{authorfullhashraw}{89fe46a549a97a8e6932137cab21ecdf}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Accident Analysis \& Prevention}
+      \field{title}{Evolution and effectiveness of road safety advertisements in Spain over 62 years (1960-2021)}
+      \field{volume}{110}
+      \field{year}{2023}
+      \field{pages}{245\bibrangedash 258}
+      \range{pages}{14}
+    \endentry
+    \entry{swedish2013effectiveness}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=03cbfe57161d12f0b48264fc13ef93b7}{%
+           family={{Swedish Road Administration}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{03cbfe57161d12f0b48264fc13ef93b7}
+      \strng{fullhash}{03cbfe57161d12f0b48264fc13ef93b7}
+      \strng{fullhashraw}{03cbfe57161d12f0b48264fc13ef93b7}
+      \strng{bibnamehash}{03cbfe57161d12f0b48264fc13ef93b7}
+      \strng{authorbibnamehash}{03cbfe57161d12f0b48264fc13ef93b7}
+      \strng{authornamehash}{03cbfe57161d12f0b48264fc13ef93b7}
+      \strng{authorfullhash}{03cbfe57161d12f0b48264fc13ef93b7}
+      \strng{authorfullhashraw}{03cbfe57161d12f0b48264fc13ef93b7}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Accident Analysis \& Prevention}
+      \field{title}{The effectiveness of road safety interventions using three different messages: Emotional, factual or combined}
+      \field{volume}{105}
+      \field{year}{2013}
+      \field{pages}{78\bibrangedash 88}
+      \range{pages}{11}
+    \endentry
+    \entry{yavrus2002workshops}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=fc9415d547f224e61fa0379fddb990f8}{%
+           family={{YA-VRUs Workshops}},
+           familyi={Y\bibinitperiod}}}%
+      }
+      \strng{namehash}{fc9415d547f224e61fa0379fddb990f8}
+      \strng{fullhash}{fc9415d547f224e61fa0379fddb990f8}
+      \strng{fullhashraw}{fc9415d547f224e61fa0379fddb990f8}
+      \strng{bibnamehash}{fc9415d547f224e61fa0379fddb990f8}
+      \strng{authorbibnamehash}{fc9415d547f224e61fa0379fddb990f8}
+      \strng{authornamehash}{fc9415d547f224e61fa0379fddb990f8}
+      \strng{authorfullhash}{fc9415d547f224e61fa0379fddb990f8}
+      \strng{authorfullhashraw}{fc9415d547f224e61fa0379fddb990f8}
+      \field{sortinit}{Y}
+      \field{sortinithash}{fd67ad5a9ef0f7456bdd9aab10fe1495}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Accident Analysis \& Prevention}
+      \field{title}{Realistic and instructive road safety messaging: YA-VRUs workshops and needs analysis}
+      \field{volume}{88}
+      \field{year}{2002}
+      \field{pages}{90\bibrangedash 102}
+      \range{pages}{13}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

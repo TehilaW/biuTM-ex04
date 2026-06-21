@@ -1,0 +1,79 @@
+%% main.tex
+%% Main LaTeX entry point for the road safety review paper.
+%% Compiled using LuaLaTeX.
+
+\documentclass{hebrew-academic-template}
+
+% Bibliography Configuration using biblatex (APA style)
+\RequirePackage{geometry} % Ensure geometry is loaded
+\RequirePackage[backend=biber,style=apa]{biblatex}
+\addbibresource{references.bib}
+
+% Globally redefine biblatex page range dash to short hyphen
+\renewcommand*{\bibrangedash}{-}
+
+% Package for landscape orientation (used for wide tables)
+\RequirePackage{pdflscape}
+
+\begin{document}
+
+% Document Metadata
+\title{\en{The Effectiveness of Safe Driving Advertisements: Persuasive or Too Frightening?}}
+\shorttitle{Safe Driving Ads: Persuasive or Frightening}
+\author{Student}
+\affiliation{המחלקה לניהול, אוניברסיטת בר-אילן}
+\logo{assets/biu_logo.png}
+
+% --- Generate Title Header ---
+\maketitle
+
+% --- Centered Academic Elsevier Abstract Block ---
+\begin{center}
+  \setlength{\fboxsep}{15pt}
+  \setlength{\fboxrule}{0.8pt}
+  \fcolorbox{secondaryblue!60}{softblue!35}{%
+    \begin{minipage}{0.85\textwidth}
+      \small
+      \begin{center}
+        \textbf{\color{primaryblue}ABSTRACT}
+      \end{center}
+      \vspace{0.1cm}
+      \en{This systematic review evaluates the effectiveness of fear and threat appeals in safe driving advertisements. While negative emotional appeals (fear, guilt, shock) are highly successful at capturing driver attention, empirical research indicates their long-term impact on driving behavior is limited unless paired with strong coping appraisals (self-efficacy and response efficacy). Based on the analysis of 20 core academic articles, we identify four major themes: the threat-coping efficacy paradox, message valence differences, cognitive biases (third-person effect and comparative optimism), and the safety costs of roadside emotional advertising. Our findings suggest that road safety campaigns should avoid abstract fear appeals and shift toward realistic, instructive, and target-specific communication strategies that empower drivers to perform safe behaviors.}
+      
+      \vspace{0.4cm}
+      \begin{center}
+        \textbf{\color{primaryblue}תקציר בעברית}
+      \end{center}
+      \vspace{0.1cm}
+      סקר שיטתי זה מעריך את האפקטיביות של פניות פחד ואיום בפרסומות לנהיגה בטוחה. בעוד שפניות רגשיות שליליות (פחד, אשמה, זעזוע) יעילות מאוד במשיכת קשב של נהגים, מחקרים אמפיריים מראים כי השפעתן לטווח הארוך על התנהגות הנהיגה בפועל היא מוגבלת, אלא אם הן משולבות עם מסרי יעילות עצמית והתמודדות גבוהה. על בסיס ניתוח של 20 מאמרי מפתח אקדמיים, אנו מזהים ארבע תמות מרכזיות ומציעים קווים מנחים מעשיים לעיצוב קמפיינים אפקטיביים המבוססים על הנחיה והעצמת נהגים.
+      
+      \vspace{0.4cm}
+      \en{\textbf{Keywords:} Road safety, Fear appeals, Threat appeals, Protection motivation, Driver behavior}
+    \end{minipage}%
+  }
+\end{center}
+
+\newpage
+
+% --- Table of Contents ---
+\tableofcontents
+
+\newpage
+
+% --- Include Chapters ---
+\include{chapters/01-introduction}
+\include{chapters/02-methodology}
+\include{chapters/03-matrix}
+\include{chapters/04-results-synthesis}
+\include{chapters/05-discussion}
+\include{chapters/06-conclusions}
+
+\newpage
+
+% --- References ---
+\hebrewsection{מקורות אקדמיים (References)}
+\begin{english}
+\printbibliography[heading=none]
+\end{english}
+
+\end{document}
